@@ -1,2 +1,2 @@
 # NoteMax-web
-NoteMax's offiicial respository
+NoteMax's official respository
