@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="NoteMax — a Python-powered Windows desktop workspace with an advanced notepad and useful built-in tools.">
+        content="NoteMax — a Python-powered desktop workspace for Windows and macOS, with an advanced notepad and useful built-in tools.">
 
     <meta name="theme-color" content="#090910">
 
@@ -298,6 +298,22 @@
 
         .button-primary:hover {
             background: linear-gradient(130deg, #BB9BFF, #8964DF);
+            transform: translateY(-3px);
+            box-shadow: 0 14px 34px rgba(111,74,194,0.33);
+        }
+
+        .button-macos {
+            color: white;
+            background: linear-gradient(130deg, #A982F5, #7551CB);
+            border: 1px solid rgba(207,185,255,0.2);
+            box-shadow: 0 8px 25px rgba(111,74,194,0.23),
+                inset 0 1px rgba(255,255,255,0.17);
+        }
+
+        .button-macos:hover {
+            color: white;
+            background: linear-gradient(130deg, #BB9BFF, #8964DF);
+            border-color: var(--purple-light);
             transform: translateY(-3px);
             box-shadow: 0 14px 34px rgba(111,74,194,0.33);
         }
@@ -1352,6 +1368,17 @@
             cursor: pointer;
         }
 
+        .platform-downloads {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 13px;
+        }
+
+        .platform-downloads .download-button {
+            margin: 0;
+        }
+
         .download-footnote {
             margin-top: 20px;
             color: var(--dim);
@@ -2030,7 +2057,7 @@
 
                     <div class="hero-kicker">
                         <span class="live-dot"></span>
-                        PYTHON POWERED · WINDOWS DESKTOP
+                        PYTHON POWERED · WINDOWS & macOS
                     </div>
 
                     <h1>
@@ -2043,7 +2070,7 @@
                         More than a traditional notepad.
                         NoteMax brings writing, programming
                         and everyday utilities together in
-                        one Windows desktop application.
+                        one desktop application for Windows and macOS.
                     </p>
 
                     <div class="hero-actions">
@@ -2522,7 +2549,7 @@
                             </summary>
                             <p>
                                 NoteMax is a Python-powered
-                                Windows desktop application
+                                desktop application for Windows and macOS,
                                 combining an advanced notepad
                                 with additional utilities.
                             </p>
@@ -2534,8 +2561,8 @@
                                 <span class="faq-plus">+</span>
                             </summary>
                             <p>
-                                NoteMax is currently distributed
-                                as a Windows desktop application.
+                                NoteMax is supported on Windows and macOS.
+                                Linux support is coming soon.
                             </p>
                         </details>
 
@@ -2591,20 +2618,30 @@
                     brings more together in one place.
                 </p>
 
-                <!-- CORRECTED INSTALLER DOWNLOAD -->
+                <div class="platform-downloads">
 
-                <a
-                    href="./NoteMax%20Setup.exe"
-                    class="button button-primary download-button"
-                    download>
+                    <!-- Windows download: intentionally kept unchanged -->
+                    <a
+                        href="./NoteMax%20Setup.exe"
+                        class="button button-primary download-button"
+                        download>
+                        Download for Windows
+                        <span>↓</span>
+                    </a>
 
-                    Download installer for Windows
-                    <span>↓</span>
+                    <!-- Place NoteMax Setup.dmg beside this HTML file -->
+                    <a
+                        href="./NoteMax%20Setup.dmg"
+                        class="button button-macos download-button"
+                        download>
+                        Download for macOS
+                        <span>↓</span>
+                    </a>
 
-                </a>
+                </div>
 
                 <div class="download-footnote">
-                    Windows Desktop Application
+                    Available for Windows and macOS · Linux support coming soon
                 </div>
 
             </div>
