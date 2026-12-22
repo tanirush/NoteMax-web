@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <meta name="description"
-        content="NoteMax — a Python-powered desktop workspace for Windows and MacOs, with an advanced notepad and useful built-in tools.">
+        content="NoteMax — a Python-powered desktop workspace for Windows, MacOs, Linux and Ubuntu, with an advanced notepad and useful built-in tools.">
 
     <meta name="theme-color" content="#090910">
 
@@ -289,33 +289,63 @@
         }
 
         .button-primary {
-            color: white;
-            background: linear-gradient(130deg, #A982F5, #7551CB);
-            border: 1px solid rgba(207,185,255,0.2);
-            box-shadow: 0 8px 25px rgba(111,74,194,0.23),
-                inset 0 1px rgba(255,255,255,0.17);
+            color: #FFFFFF;
+            background: #0078D4;
+            border: 1px solid #0078D4;
+            box-shadow: 0 8px 25px rgba(0,120,212,0.22);
         }
 
         .button-primary:hover {
-            background: linear-gradient(130deg, #BB9BFF, #8964DF);
+            color: #FFFFFF;
+            background: #005A9E;
+            border-color: #005A9E;
             transform: translateY(-3px);
-            box-shadow: 0 14px 34px rgba(111,74,194,0.33);
+            box-shadow: 0 14px 34px rgba(0,90,158,0.30);
         }
 
         .button-macos {
-            color: white;
-            background: linear-gradient(130deg, #A982F5, #7551CB);
-            border: 1px solid rgba(207,185,255,0.2);
-            box-shadow: 0 8px 25px rgba(111,74,194,0.23),
-                inset 0 1px rgba(255,255,255,0.17);
+            color: #FFFFFF;
+            background: #1D1D1F;
+            border: 1px solid #1D1D1F;
+            box-shadow: 0 8px 25px rgba(29,29,31,0.25);
         }
 
         .button-macos:hover {
-            color: white;
-            background: linear-gradient(130deg, #BB9BFF, #8964DF);
-            border-color: var(--purple-light);
+            color: #FFFFFF;
+            background: #333336;
+            border-color: #333336;
             transform: translateY(-3px);
-            box-shadow: 0 14px 34px rgba(111,74,194,0.33);
+            box-shadow: 0 14px 34px rgba(29,29,31,0.35);
+        }
+
+        .button-linux {
+            color: #FFFFFF;
+            background: #2B2E33;
+            border: 1px solid #2B2E33;
+            box-shadow: 0 8px 25px rgba(43,46,51,0.25);
+        }
+
+        .button-linux:hover {
+            color: #FFFFFF;
+            background: #1C1E21;
+            border-color: #1C1E21;
+            transform: translateY(-3px);
+            box-shadow: 0 14px 34px rgba(28,30,33,0.35);
+        }
+
+        .button-ubuntu {
+            color: #FFFFFF;
+            background: #E95420;
+            border: 1px solid #E95420;
+            box-shadow: 0 8px 25px rgba(233,84,32,0.24);
+        }
+
+        .button-ubuntu:hover {
+            color: #FFFFFF;
+            background: #C74316;
+            border-color: #C74316;
+            transform: translateY(-3px);
+            box-shadow: 0 14px 34px rgba(199,67,22,0.35);
         }
 
         .button-arrow {
@@ -2057,7 +2087,7 @@
 
                     <div class="hero-kicker">
                         <span class="live-dot"></span>
-                        PYTHON POWERED · WINDOWS & MacOs
+                        PYTHON POWERED · WINDOWS · MacOs · LINUX · UBUNTU
                     </div>
 
                     <h1>
@@ -2070,7 +2100,7 @@
                         More than a traditional notepad.
                         NoteMax brings writing, programming
                         and everyday utilities together in
-                        one desktop application for Windows and MacOs.
+                        one desktop application for Windows, MacOs, Linux and Ubuntu.
                     </p>
 
                     <div class="hero-actions">
@@ -2549,7 +2579,7 @@
                             </summary>
                             <p>
                                 NoteMax is a Python-powered
-                                desktop application for Windows and MacOs,
+                                desktop application for Windows, MacOs, Linux and Ubuntu,
                                 combining an advanced notepad
                                 with additional utilities.
                             </p>
@@ -2560,9 +2590,7 @@
                                 Which operating system does it support?
                                 <span class="faq-plus">+</span>
                             </summary>
-                            <p>
-                                NoteMax is supported on Windows and MacOs.
-                                                    </p>
+                            <p>NoteMax is supported on Windows, MacOs, Linux and Ubuntu.</p>
                         </details>
 
                         <details>
@@ -2619,7 +2647,7 @@
 
                 <div class="platform-downloads">
 
-                    <!-- Windows download: intentionally kept unchanged -->
+                    <!-- Keep the Windows download filename unchanged. -->
                     <a
                         href="./NoteMax%20Setup.exe"
                         class="button button-primary download-button"
@@ -2628,7 +2656,7 @@
                         <span>↓</span>
                     </a>
 
-                    <!-- Place NoteMax Setup.dmg beside this HTML file -->
+                    <!-- Place NoteMax Setup.dmg beside this HTML file. -->
                     <a
                         href="./NoteMax%20Setup.dmg"
                         class="button button-macos download-button"
@@ -2637,10 +2665,28 @@
                         <span>↓</span>
                     </a>
 
+                    <!-- Place the Linux .deb package beside this HTML file. -->
+                    <a
+                        href="./NoteMax-Linux.deb"
+                        class="button button-linux download-button"
+                        download>
+                        Download for Linux
+                        <span>↓</span>
+                    </a>
+
+                    <!-- Place the Ubuntu .deb package beside this HTML file. -->
+                    <a
+                        href="./NoteMax-Ubuntu.deb"
+                        class="button button-ubuntu download-button"
+                        download>
+                        Download for Ubuntu
+                        <span>↓</span>
+                    </a>
+
                 </div>
 
                 <div class="download-footnote">
-                    Available for Windows and MacOs
+                    Available for Windows, MacOs, Linux and Ubuntu
                 </div>
 
             </div>
